@@ -1,0 +1,27 @@
+//java
+*.class
+*.jar
+*.war
+*.ear
+target/
+.classpath
+.project
+.settings/
+
+//cpp
+*.o
+*.out
+*.exe
+build/
+bin/
+*.slo
+*.obj
+
+//os specific files
+.DS_Store
+Thumbs.db
+
+.idea/
+.vscode/
+*.swp
+*.swo
